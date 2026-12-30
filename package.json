@@ -1,0 +1,26 @@
+{
+  "name": "paper-cutout-literature-intro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts LiteratureIntro out/literature-intro.mp4",
+    "voice": "node scripts/generate-voice.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.552",
+    "@remotion/media": "4.0.552",
+    "@andresaya/edge-tts": "^1.2.12",
+    "remotion": "4.0.552",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "@types/react-dom": "19.0.0",
+    "typescript": "5.8.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}
