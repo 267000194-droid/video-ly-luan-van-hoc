@@ -8,12 +8,14 @@
     "voice": "node scripts/generate-voice.mjs"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.552",
-    "@remotion/media": "4.0.552",
     "@andresaya/edge-tts": "^1.2.12",
-    "remotion": "4.0.552",
+    "@remotion/cli": "4.0.552",
+    "@remotion/google-fonts": "^4.0.552",
+    "@remotion/media": "4.0.552",
+    "@remotion/media-utils": "^4.0.552",
     "react": "19.0.0",
-    "react-dom": "19.0.0"
+    "react-dom": "19.0.0",
+    "remotion": "4.0.552"
   },
   "devDependencies": {
     "@types/react": "19.0.0",
